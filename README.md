@@ -243,7 +243,7 @@ Greetings,
 
 Thank you for your participation in the <insert meeting name>.
 
-Please review key decisions and action items, let us know if anything was missed or misinterpreted: send any edits or corrections to Vic at rdivecha@med.umich.edu.
+Please review key decisions and action items, let us know if anything was missed or misinterpreted: send any edits or corrections to <name> at <email>
 
 ---
 
