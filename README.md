@@ -38,7 +38,7 @@ Agenda Outline:
 
 # Meeting Header with Invitees
 
-Create meeting notes header including a list of invitees as a comma separated list of names (first last) from this meeting invite.
+Create meeting notes header including a list of invitees as a comma separated list of names (first last) from this meeting invite and RSVP table.
 
 Requirements:
 - Remove the "To" and "CC"
